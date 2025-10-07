@@ -1,0 +1,289 @@
+:root
+{
+    --bleumetal: rgb(50,120,170)
+}
+
+
+body
+{
+    background-color: light-dark(white, black);
+    margin: 0;
+    font-family: Verdana;
+    overflow-x: hidden;
+}
+
+navh,navb
+{
+    padding: 4px;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    a
+    {
+        align-content: center;
+        text-decoration: none;
+        color: var(--bleumetal);
+        font-weight: bold;
+    }
+    a:hover
+    {
+        text-decoration: underline;
+    }
+}
+navh
+{
+    border-bottom: solid 0.5px gray;
+    position: sticky;
+    z-index: 10;
+    div
+    {
+        align-content: center;
+    }
+    form
+    {
+        align-content: center;
+        input
+        {
+            border-radius: 10px 0 0 10px;
+            border: 1px solid rgb(180, 180, 180);
+            border-right: none;
+            padding: 2.5px;
+            margin: 0;
+        }
+        button
+        {
+            margin: -6px;
+            border-radius: 0 10px 10px 0;
+            border: 1px solid rgb(180, 180, 180);
+            border-left: none;
+            background-color: white;
+        }
+    }
+}
+navb
+{
+    border-top: solid 0.5px gray;
+    sous-menu
+    {
+        display:block;
+        a
+        {
+            padding: 0%;
+            font-weight: normal;
+
+        }
+        p
+        {
+            margin: 0;
+            font-weight: bold;
+        }
+    }
+}
+
+
+contenu
+{
+    margin: 25px 10%;
+    padding: 40px 15px;
+    background-color: var(--bleumetal);
+    display: block;
+    color:  white;
+    
+    form
+    {
+        input
+        {
+            border-radius: 5px;
+            border: none;
+            padding-left: 5px;
+            width: 100%;
+        }
+
+        input[type="radio"]
+        {
+            display: none;
+            
+        }
+        input[type="number"]
+        {
+            height: 20px;
+            width: 40px;
+        }
+
+        label
+        {
+            display: flex;
+            flex-direction: column;
+            img
+            {
+                width: 80px;
+                height: 80px;
+            }
+        }
+        
+        tag,tags
+        {
+            display: inline-block;
+            background-color: gray;
+            padding: 7.5px;
+            margin: 5px;
+            border-radius: 10px;
+            filter: drop-shadow(0px 0px 5px #0f66a4);
+        }
+        tag
+        {
+            filter: drop-shadow(0px 0px 5px #899aa6);
+            background-color: white;
+            color: var(--bleumetal);
+        }
+
+        button
+        {
+            border: none;
+            margin: 0;
+            padding: 5px;
+            border-radius: 5px;
+            img
+            {
+                width: 10px;
+                height: 10px;
+                border: none;
+                border-radius: 0;
+                margin: 0;
+                padding: 0;
+            }
+        }
+
+        label
+        {
+            text-wrap: nowrap;
+        }
+    }
+
+    grille
+    {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        a
+        {
+            min-width: 150px;
+            flex-direction: column;
+            
+            background-color: white;
+            color: black;
+            margin: 5px;
+            padding: 20px;
+            border-radius: 10px;
+            article
+            {
+                p
+                {
+                    color: var(--bleumetal);
+                }
+
+                prix
+                {
+                    color: var(--bleumetal);
+                    display: flex;
+                    height: 100%;
+                    vertical-align: bottom;
+                    font-weight: bold;
+                    margin: 0;
+                    padding: 0;
+                }
+            }
+        }
+        a:hover
+        {
+            background-color: #e3e3e3;
+            text-decoration: none;
+        }
+    }
+
+    produit
+    {
+        display: flex;
+        
+        img
+        {
+            margin: 20px;
+            border-radius: 20px;
+            height: 200px;
+            width: 200px;
+        }
+
+        h1
+        {
+            font-size: xx-large;
+            margin: 0;
+        }
+
+        form
+        {
+            max-width: max-content;
+        }
+    }
+
+    commande
+    {
+        padding: 50px;
+        margin: 50px 0;
+        background-color: white;
+        border-radius: 16px;
+        display: block;
+        color: black;
+        img
+        {
+            padding-right: 20px;
+        }
+        article
+        {
+            display: flex;
+            p, prix
+            {
+                color: black;
+            }
+        }
+        sep
+        {
+            border-color: black;
+        }
+    }
+
+    pagination
+    {
+        display: flex;
+        justify-content: center;
+        a
+        {
+            margin: 5px;
+        }
+    }
+}
+
+a
+{
+    background-color: white;
+    color: var(--bleumetal);
+    padding: 5px 7px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+a:hover
+{
+    text-decoration: underline;
+}
+
+erreur
+{
+    color: red;
+    font-weight: bold;
+}
+
+sep
+{
+    display: block;
+    border-bottom: solid 0.5px white;
+    margin: 10px 0;
+    padding: 20px 0;
+}
